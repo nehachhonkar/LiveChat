@@ -1,0 +1,67 @@
+.contact-container {
+    width: 100%;
+    max-width: 650px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    margin: 30px auto;
+    border: 2px solid #004bf2;
+    box-sizing: border-box;
+}
+
+input.search_name {
+    margin: 15px 0;
+    border-radius: 6px;
+    width: 100%;
+    padding: 13px;
+    font-size: 15px;
+    border: 1px solid #b9b9b9b0;
+    background: #f5f3ff;
+    box-sizing: border-box;
+}
+
+input.search_people {
+    margin: 15px 0;
+    border-radius: 6px;
+    width: 100%;
+    padding: 13px;
+    font-size: 15px;
+    border: 1px solid #b9b9b9b0;
+    background: #f5f3ff;
+    box-sizing: border-box;
+}
+
+.contact-card {
+    border-radius: 7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f5f3ff;
+    padding: 20px;
+    margin: 15px;
+}
+
+button.chat-btn {
+    padding: 8px 18px;
+    background: #004bf2;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button.search-btn {
+    padding: 11px 21px;
+    background: #004bf2;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.search-box1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}

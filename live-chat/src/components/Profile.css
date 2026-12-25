@@ -1,0 +1,189 @@
+
+
+.account-container {
+  display: flex;
+  min-height: 100vh;
+  background: white;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Sidebar */
+
+.account-sidebar {
+  width: 250px;
+  border-right: 1px solid #eeeeee;
+  flex-shrink: 0;
+}
+
+.back-dashboard {
+  height: 65px;
+  padding: 23px 20px;
+  border-bottom: 1px solid #eeeeee;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.account-nav {
+  margin-top: 10px;
+}
+
+.nav-item {
+  padding: 10px 20px;
+  font-size: 14px;
+  color: #777;
+  cursor: pointer;
+}
+
+.nav-item.active {
+  background: #f0f0f0;
+  color: #6622b8;
+}
+
+.sidebar-bottom {
+  padding: 30px 20px;
+  font-size: 13px;
+  color: #777;
+}
+
+.sidebar-bottom p {
+  margin-bottom: 15px;
+}
+
+/* Main Content */
+
+.account-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.account-header {
+  height: 65px;
+  border-bottom: 1px solid #eeeeee;
+  padding: 22px 25px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.profile-section {
+  width: 100%;
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 0 25px;
+}
+
+.profile-section h2 {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+/* Avatar */
+
+.profile-avatar {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  background: #f1f3f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 45px;
+  margin-bottom: 25px;
+}
+
+/* Form */
+
+.profile-section form {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-section label {
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.profile-section input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  outline: none;
+  background: #f1f2f4;
+  border-radius: 4px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.profile-section input:disabled {
+  color: #555;
+  opacity: 1;
+}
+
+.change-email {
+  align-self: flex-end;
+  border: none;
+  background: transparent;
+  color: #555;
+  cursor: pointer;
+  font-size: 12px;
+  margin-top: -7px;
+  margin-bottom: 20px;
+}
+
+.save-btn {
+  width: 100%;
+  padding: 12px;
+  background: #6815c9;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background: #5110a0;
+}
+
+.success-message {
+  color: green;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.delete-account {
+  margin-top: 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .account-sidebar {
+    width: 130px;
+  }
+
+  .back-dashboard,
+  .nav-item {
+    padding-left: 10px;
+    font-size: 12px;
+  }
+
+  .sidebar-bottom {
+    padding: 20px 10px;
+    font-size: 11px;
+  }
+
+  .account-header {
+    padding-left: 15px;
+  }
+
+  .profile-section {
+    margin-top: 35px;
+    padding: 0 15px;
+  }
+}

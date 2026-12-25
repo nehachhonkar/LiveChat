@@ -1,0 +1,127 @@
+*{
+box-sizing: border-box;
+}
+
+.register_container {
+    display: flex;
+     min-height: 100vh;
+    background: #eae8e8;
+    align-items: center;
+    justify-content: center;
+}
+
+.register-form-wrapper {
+    width: 100%;
+    max-width: 420px;
+}
+.register_right {
+    background: #ffff;
+    padding: 49px;
+    display: flex;
+    align-items: anchor-center;
+    justify-content: center;
+    border-radius: 0 12px 12px 0;
+}
+h2.form-title {
+    font-size: 26px;
+    font-weight: 700;
+    padding-bottom: 8px;
+}
+p.form-para {
+    font-size: 14px;
+    color: #004bf2;
+    font-weight: 500;
+}
+.purple-line {
+    width: 30%;
+    height: 4px;
+    background: #004bf2;
+    border-radius: 12px;
+    margin: 10px 0 32px 0;
+}
+.name {
+    width: 100%;
+    padding: 11px 20px;
+    border: 1px solid #b9b9b9b0;
+    border-radius: 5px;
+    font-size: 15px;
+    margin-bottom: 10px;
+   color: #17151b !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.email {
+       width: 100%;
+    padding: 11px 20px;
+    border: 1px solid #b9b9b9b0;
+    border-radius: 5px;
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: #17151b !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.password {
+      width: 100%;
+    padding: 11px 20px;
+    border: 1px solid #b9b9b9b0;
+    border-radius: 5px;
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: #17151b !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+.registerbtn {
+    width: 100%;
+    padding: 8px 20px;
+    border: 1px solid #004bf2;
+    border-radius: 5px;
+    font-size: 15px;
+    color: #fff;
+    font-weight: 600;
+    background: #004bf2;
+}
+.login-link {
+    font-size: 15px;
+    margin: 18px;
+}
+.login-link a {
+    text-decoration: none;
+    padding: 0px 3px;
+    color:#004bf2
+}
+img.registerImg {
+    width: 90%;
+    height: 210px;
+}
+.register_left {
+    color: #fff;
+    border-radius: 15px 0 0 15px;
+    background: linear-gradient(175deg,rgba(272, 184, 163, -95) 0%, rgba(0, 75, 242, 1) 35%);
+}
+.brand {
+    font-size: 25px;
+    font-weight: 700;
+}
+.brandtagline {
+    font-size: 13px;
+    padding: 0px 20px;
+}
+h1.join_heading {
+    font-size: 27px;
+    padding: 0 0 16px;
+}
+p.join_para {
+    font-size: 13px;
+}
+.brand img {
+    width: 160px;
+    }
+.welcome_text {
+    padding: 27px;
+}
+button.registerbtn:hover {
+    border: 2px solid #004bf2;
+    background: #fff;
+    color: #004bf2;
+}
